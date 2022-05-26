@@ -1,5 +1,9 @@
 Example LibAddonMenu DualListBox widget LAM optionsData:
 
+Dependencies needed:
+LibShifterBox https://www.esoui.com/downloads/info2444-LibShifterBox.html
+
+
 How does it look like?<br>
 ![](https://files.gitter.im/56a7e44de610378809be5844/Xrcm/image.png)
 

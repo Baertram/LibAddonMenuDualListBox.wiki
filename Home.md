@@ -1,9 +1,9 @@
 Example LibAddonMenu DualListBox widget LAM optionsData:
 
-How does it look like?
+How does it look like?<br>
 ![](https://files.gitter.im/56a7e44de610378809be5844/Xrcm/image.png)
 
-Code for your LAM panel:
+Code for your LAM panel:<br>
 ```
 local defaults = {
     --Attention: Left and right list MUST have unique keys in combination: Means same key cannot be in both tables!

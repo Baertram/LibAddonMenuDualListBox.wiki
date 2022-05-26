@@ -16,8 +16,8 @@ local defaults = {
 }
 local settings = ZO_SavedVars:NewAccountWide(MyAddonSVTableName, 1, "settingsForAll", defaults, GetWorldName())
 
-settings.testLeftList = {} --should be fileld from defaults SV via param defaultLeftList 
-settings.testRightList = {} --should be fileld from defaults SV via param defaultRightList 
+--settings.testLeftList = {} --If SVa re empty: should be filled from defaults SV "defaults" via entry defaultLeftList 
+--settings.testRightList = {} --If SV are empty: should be filled from defaults SV "defaults" via entry defaultRightList 
 
 
 --For the LAM optionsData at you panel's data

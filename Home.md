@@ -11,6 +11,9 @@ local settings = ZO_SavedVars:NewAccountWide(MyAddonSVTableName, 1, "settingsFor
 settings.testLeftList = {} --should be fileld from defaults SV via param defaultLeftList 
 settings.testRightList = {} --should be fileld from defaults SV via param defaultRightList 
 
+
+--For the LAM optionsData at you panel's data
+{
             type        = "duallistbox",
             name        = "MyAddonCustomControlName",
             reference   = "MyAddonCustomControl", -- unique name for your control to use as reference (optional) The <reference>.dualListBox is the direct reference to the dual list box control then

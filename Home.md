@@ -11,13 +11,15 @@ Code for your LAM panel:<br>
 ```
 local defaults = {
     --Attention: Left and right list MUST have unique keys in combination: Means same key cannot be in both tables!
+    --If you use resetFunc at the widget to clear the left list and right list manually make sure to always clear both tables
+    --before trying to add new entries! Else the keys might still be in rightList as you try to add default keys (with same key) in leftList e.g.
    leftList = { [1] = "Test 1", [2] = "Test 2" },
    rightList = { [3] = "Test 3", [4] = "Test 4"}
 }
 local settings = ZO_SavedVars:NewAccountWide(MyAddonSVTableName, 1, "settingsForAll", defaults, GetWorldName())
 
---settings.testLeftList = {} --If SVa re empty: should be filled from defaults SV "defaults" via entry defaultLeftList 
---settings.testRightList = {} --If SV are empty: should be filled from defaults SV "defaults" via entry defaultRightList 
+--settings.testLeftList = {} --If SavedVariables a re empty: should be filled from defaults SV "defaults" via entry defaultLeftList 
+--settings.testRightList = {} --If SavedVariables are empty: should be filled from defaults SV "defaults" via entry defaultRightList 
 
 
 --For the LAM optionsData at you panel's data
@@ -36,7 +38,7 @@ local settings = ZO_SavedVars:NewAccountWide(MyAddonSVTableName, 1, "settingsFor
             setFuncRightList = function(values) settings.testRightList = values end,
             defaultLeftList =  defaults.leftList, --table or function returning a table with the default entries at the left list (optional). Left and right list's keys must be unique in total!
             defaultRightList = defaults.leftList, --table or function returning a table with the default entries at the right list (optional). Left and right list's keys must be unique in total!
-
+            resetFunc = function(customControl) your code to reset the 2 listBoxes now. customControl.dualListBox provides functions ClearLeftList(), ClearRightList(), AddEntriesToLeftList(listEntries), AddEntriesToRightList(listEntries)  end, (optional)
             --======================================================================================================================
             -- -v- The dual lists setup data                                                                                -v-
             --======================================================================================================================
